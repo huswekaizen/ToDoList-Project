@@ -1,0 +1,318 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 0;
+}
+
+
+.home{
+    background-color: #111111;
+    height: 100vh;
+    display: flex;
+    overflow: hidden;
+}
+
+
+
+.sideBar{
+    margin: 40px 0 0 20px;
+    padding: 10px;
+    min-width: 256px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    max-height: 600px;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: thin; /* IE and Edge */
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent; /* Firefox fallback */
+}.sideBar::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+/* Show scrollbar only when hovered */
+.sideBar:hover {
+  scrollbar-width: thin;
+  scrollbar-color: #63039e transparent;
+}
+
+.sideBar:hover::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sideBar:hover::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sideBar:hover::-webkit-scrollbar-thumb {
+  background-color: #63039e;
+  border-radius: 10px;
+}
+
+.sideBar:hover::-webkit-scrollbar-thumb:hover {
+  background-color: #a931f3;
+}
+
+
+.sideBarTop{
+    margin: 0 0 40px 0;
+}.sideBarTop h1{
+    font-size: 16px;
+    margin: 0 0 20px 0;
+}.sideBarTop h1 span{
+    color: #cd7cff;
+}.sideBarTop button{
+    background-color: transparent;
+    border: none;
+    background-color: #161618;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 18px 24px;
+    border-radius: 20px;
+}
+
+
+.sideBarMid{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}.sideBarMidBtn{
+    background-color: transparent;
+    border: none;
+    color: #f1f1f1;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 8px 32px;
+    border-radius: 20px;
+    text-align: left;
+    text-decoration: none;
+}.sideBarMidCreateBtn{
+    background-color: transparent;
+    border: none;
+    color: #f1f1f1;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 3px 24px;
+    margin-top: 18px;
+    border-radius: 20px;
+    text-align: left;
+}.showList{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 4px 32px;
+}.showList h4{
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e4e4e4;
+
+}.showList input{
+    width: 14px;
+    height: 14px;
+    border: 1px solid #ccc;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.btn{
+    background-color: transparent;
+    border: none;
+    color: #f1f1f1d0;
+    font-weight: 500;
+    font-size: 14px;
+    margin: 10px 0 0 0 ;
+    padding: 4px 32px;
+    border-radius: 20px;
+    text-align: left;
+}.btnIcon {
+    border-radius: 100%;
+    width: 20px;
+    height: 30px;
+}
+
+
+.sideBarMidBtn:hover, .sideBarMidCreateBtn:hover{
+    transition: .2s ease-in;
+    background-color: #a731f033;
+}
+
+.sideBarBottom{
+    margin-top: 15px;
+    margin-bottom: 50px;
+}.sideBarBottom button{
+    background-color: transparent;
+    border: none;
+    background-color: #161618;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 20px 36px;
+    border-radius: 20px;
+}
+
+.web{
+    width: 100%;
+    display: flex;
+    margin: auto;
+    overflow-x: auto;
+    overflow-y: hidden;
+    height: 100%;
+    min-height: 100vh;
+    scroll-behavior: smooth;
+}.web::-webkit-scrollbar {
+  height: 6px; /* horizontal scroll = height */
+}
+
+.web::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.web::-webkit-scrollbar-thumb {
+  background-color: #63039e; /* soft purple */
+  border-radius: 10px;
+}
+
+.web::-webkit-scrollbar-thumb:hover {
+  background-color: #a931f3;
+}
+
+.main{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    padding: 40px 20px 20px 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.tasks{
+    box-sizing: border-box;
+    display: flex;
+    gap: 20px;
+    margin: 0 0 0 0;
+    flex-direction: column;
+    padding-bottom: 10px;
+    background-color: #0d0d10;
+    border: 1px solid #a931f377;
+    border-radius: 20px;
+    width: 65%;
+    min-width: 330px;
+    min-height: 400px;
+    max-width: 640px;
+    max-height: 400px;
+    overflow-y: auto;
+    height: auto;
+  
+}.tasks::-webkit-scrollbar {
+    width: 4px; /* thin scrollbar */
+}
+
+.tasks::-webkit-scrollbar-track {
+     background: transparent; /* no background for track */
+}
+
+.tasks::-webkit-scrollbar-thumb {
+    background-color: #45056d; /* semi-transparent purple */
+    border-radius: 20px;
+}
+
+.tasks::-webkit-scrollbar-thumb:hover {
+    background-color: #a931f3; /* solid on hover */
+}
+.tasks h1{
+    font-size: 22px;
+    margin: 20px 20px 8px 17px;
+    font-weight: 500;
+}.button{
+    color: #cd7cff;
+    width: calc(100% - 20px);
+    margin: 0 10px;
+    background-color: transparent;
+    border: none;
+    font-weight: 600;
+    font-size: 16px;
+    text-align: left;
+    padding: 8px 12px;
+    border-radius: 20px;
+}.button:hover{
+    transition: .2s ease-in;
+    background-color: #a731f033;
+}.taskDelete{
+    margin-top: 10px;
+    margin-right: 12px;
+    padding: 10px;
+    border-radius: 100px;
+    background-color: transparent;
+    border: none;
+    transition: .2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}.taskDelete:hover{
+    background-color: #6c18a042;
+}.taskDeleteIcon{
+    color: #ff4444;
+    font-size: 22px;
+}
+
+.taskList{
+    background-color: #1b1b1b8e;
+    width: 100%;
+    margin: 0 0 0 0;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 110px;
+
+    height: auto;
+}.taskList input{
+    background-color: transparent;
+    padding: 10px;
+    border: none;
+    font-size: 14px;
+    resize: none;
+    overflow: hidden;
+}.taskList input:focus {
+    border: none;
+    outline: none;
+}.taskItem{
+    display: flex;
+    gap: 10px;
+    margin: 0 0 7px 17px;
+    width: 100%;
+    max-width: 85%;
+    cursor: pointer;
+}.taskItem h4{
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e4e4e4;
+}.taskCheckBox{
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: transparent;
+    border: 2px solid #888; /* Adjust border color */
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+}.taskCheckBox:hover{
+    transition:ease;
+    background-color: #a731f0;
+}

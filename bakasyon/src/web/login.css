@@ -1,0 +1,90 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Geist";
+  color: white;
+}
+
+.login{
+  background-color: #0d0d10;
+  height: 100vh;
+}
+
+.web{
+  width: 100%;
+  max-width: 1280px;
+  margin: auto;
+
+
+}
+
+.main{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Form Design */
+.form{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  flex-direction: column;
+  margin: 100px;
+  padding-bottom: 30px;
+  background-color: #161618;
+  border-radius: 20px;
+  width: 30%;
+  height: auto;
+}.pass{
+  background-color: #22af51;
+  border: 3px solid #1c1c1d;
+  padding: 13px 16px;
+  margin-bottom: -35px;
+  color: #f1f1f1;
+  font-weight: 500;
+  font-size: 13px;
+  border-radius: 7px;
+}.error{
+  background-color: #af3a22;
+  border: 3px solid #1c1c1d;
+  padding: 13px 11px;
+  margin-bottom: -35px;
+  color: #f1f1f1;
+  font-weight: 500;
+  font-size: 13px;
+  border-radius: 7px;
+}.form h1{
+  margin-top: 30px;
+}.form-input{
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}.form-input input{
+  background-color: transparent;
+  padding: 12px;
+  padding-left: 20px;
+  border-radius: 5px;
+  border: 1px solid #2e2e30;
+}.form button{
+  background-color: #a33a25;
+  border: 3px solid #1c1c1d;
+  color: #f1f1f1;
+  font-weight: 500;
+  padding: 8px 32px;
+  margin-top: -16px;
+  border-radius: 7px;
+}.form button:hover{
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+  background-color: #d13b1d;
+}.form a{
+  margin-top: -45px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 400;
+  text-decoration: none;
+  color: #9c9c9c;
+}

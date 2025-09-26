@@ -1,0 +1,23 @@
+.sign{
+    background-color: #0d0d10;
+    height: 100vh;
+}
+
+.form-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.forms{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.forms button{
+    margin-top: 10px;
+}

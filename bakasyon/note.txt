@@ -1,0 +1,13 @@
+ToDo tomorrow
+
+
+- study what you just added yesterday yesterday
+- create delete for the taskLists to delete these taskLists
+- create add tasks for these taskList to be able to add tasks on these tasksLists
+
+
+Objectibo:
+- tomorrow create a prop for the task list
+- create functionalities like button to add list of tasks and others
+- create backend and database that connects these tasks to the database of the username
+eg. when added tasks in a ilia topuria account, it will be saved on its database where ilia topuria username is.
